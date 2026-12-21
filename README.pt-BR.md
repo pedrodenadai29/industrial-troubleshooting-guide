@@ -8,6 +8,14 @@
 
 Progressive Web App (PWA) de demonstração para consulta de orientações genéricas de diagnóstico e solução de problemas em ambientes industriais. O catálogo público contém oito exemplos sintéticos, distribuídos em oito famílias.
 
+## Como investigar um sintoma?
+
+1. Comece pela família do equipamento ou escreva parte do sintoma. A busca considera fragmentos e sinônimos para ordenar os cartões.
+2. Abra o cartão que melhor descreve o caso e siga as perguntas do roteiro conforme as observações disponíveis.
+3. Se o caso divergir do exemplo, volte à lista e refine a busca. Os exemplos sintéticos servem para explorar o método de diagnóstico.
+
+**Para explorar o código** · [index.html](index.html)
+
 ## Funcionalidades
 
 - Catálogo de diagnósticos e fluxos de orientação.
