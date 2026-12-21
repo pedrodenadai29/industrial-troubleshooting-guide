@@ -1,16 +1,37 @@
 # Industrial Troubleshooting Guide
 
+![JavaScript](https://img.shields.io/badge/JavaScript-16324F?style=flat-square) ![PWA](https://img.shields.io/badge/PWA-096B66?style=flat-square) ![Web Speech API](https://img.shields.io/badge/Web_Speech_API-365B89?style=flat-square)
+
 [Português (Brasil)](README.pt-BR.md) · [Automated checks](https://github.com/pedrodenadai29/industrial-troubleshooting-guide/actions) · [Visual portfolio](https://github.com/pedrodenadai29/pedrodenadai29/blob/main/docs/portfolio-previews.md)
 
 ## Overview
 
 Progressive Web App for browsing generic industrial troubleshooting guidance. The public catalog has eight synthetic examples in eight families.
 
+## Worked example
+
+Different teams may use different names for a symptom. The guide provides two routes to the relevant diagnostic procedure.
+
+| Scenario | How to read it |
+| --- | --- |
+| Equipment family known | Browse the family and compare its cards. |
+| Only part of the report is available | Search the fragment and check the context of ranked matches before following the questions. |
+
 ## How do I investigate a symptom?
 
 1. Choose an equipment family or enter part of a symptom. The search ranks cards using fragments and synonyms.
 2. Open the closest match and work through its questions using the observations available.
 3. If observations diverge from the example, return to the list and refine the query. The synthetic cases illustrate how guided diagnosis works.
+
+## Workflow
+
+```mermaid
+flowchart TD
+    A["Family"] --> C["Cards"]
+    B["Search term"] --> C
+    C --> D["Guided steps"]
+    E["Observations"] --> D
+```
 
 **Explore the code** · [index.html](index.html)
 
@@ -41,5 +62,3 @@ There is no backend or dedicated database. The catalog uses synthetic guidance, 
 ## Project documentation
 
 [Changelog](CHANGELOG.md) · [Project context](PROJECT_CONTEXT.md) · [Security](SECURITY.md)
-
-For configuration details and limitations in Portuguese, see [README.pt-BR.md](README.pt-BR.md).
