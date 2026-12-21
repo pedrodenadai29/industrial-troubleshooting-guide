@@ -6,6 +6,14 @@
 
 Progressive Web App for browsing generic industrial troubleshooting guidance. The public catalog has eight synthetic examples in eight families.
 
+## How do I investigate a symptom?
+
+1. Choose an equipment family or enter part of a symptom. The search ranks cards using fragments and synonyms.
+2. Open the closest match and work through its questions using the observations available.
+3. If observations diverge from the example, return to the list and refine the query. The synthetic cases illustrate how guided diagnosis works.
+
+**Explore the code** · [index.html](index.html)
+
 ## Features
 
 - Diagnostic catalog and guided workflows; family-based navigation and cards.
@@ -34,4 +42,4 @@ There is no backend or dedicated database. The catalog uses synthetic guidance, 
 
 [Changelog](CHANGELOG.md) · [Project context](PROJECT_CONTEXT.md) · [Security](SECURITY.md)
 
-The original Portuguese documentation is preserved in [README.pt-BR.md](README.pt-BR.md), including additional configuration details and limitations.
+For configuration details and limitations in Portuguese, see [README.pt-BR.md](README.pt-BR.md).
